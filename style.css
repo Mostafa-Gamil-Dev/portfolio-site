@@ -203,7 +203,8 @@ nav {
     font-size: 22px;
     font-weight: 500;
     color: #094836;
-    line-height: 2.5;
+    line-height: 2;
+    margin-bottom: 1rem;
 }
 
 .header-content .content-text .social-icons {

@@ -284,9 +284,9 @@ nav {
 
 .about-content {
     margin-top: 4rem;
-    display: grid;
+    /* display: grid;
     grid-template-columns: 2fr 1fr;
-    column-gap: 3rem;
+    column-gap: 3rem; */
 }
 
 .about-content .col-1 h3 {
